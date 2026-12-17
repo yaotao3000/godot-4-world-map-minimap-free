@@ -1,0 +1,15 @@
+config_version=5
+
+[application]
+
+config/name="World Map & Minimap Pin Projection Starter"
+config/description="Standalone MIT Godot 4.6 starter for interactive 2D world maps, custom pins, category filters, and live world-to-minimap projection."
+run/main_scene="res://scenes/WorldMapDemo.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.png"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
